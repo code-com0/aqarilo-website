@@ -1,8 +1,0 @@
-﻿data: {"msg":"estimation","event_id":"c392b0bccd874b60aafba1f317274a12","rank":0,"queue_size":1,"rank_eta":null}
-
-data: {"msg":"process_starts","event_id":"c392b0bccd874b60aafba1f317274a12","eta":null}
-
-data: {"msg":"process_completed","event_id":"c392b0bccd874b60aafba1f317274a12","output":{"error":"'The requested GPU duration (360s) is larger than the maximum allowed. Subscribe to Hugging Face PRO to allow GPU tasks up to 40 min - https://huggingface.co/subscribe/pro?from=ZeroGPU'","duration":10,"visible":true},"success":false}
-
-data: {"msg":"close_stream"}
-

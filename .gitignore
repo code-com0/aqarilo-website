@@ -1,0 +1,59 @@
+# Essentials - already tracked
+ffmpeg_essentials.zip
+
+# FFmpeg tools - large binary files
+tools/ffmpeg/
+
+# SadTalker AI project - not part of website
+sadtalker/
+
+# Personal media files
+omar_ad_9x16.mp4
+omar_ad_9x16.srt
+omar_face.jpg
+omar-profile.jpg
+omarrr.jpg
+omar_script.mp3
+omar_lipsync_raw.mp4
+
+# Build scripts (personal)
+build_final.ps1
+build_final_bom.ps1
+make_subs.ps1
+make_subs_bom.ps1
+
+# JSON data files (project-specific)
+queue_body.json
+queue_body2.json
+queue_body3.json
+queue_data.json
+predict_body.json
+lp_body.json
+lp_result.txt
+
+# Other personal files
+cover.png
+cover.html
+heygen_9bb3704a62264199b82dbacfaa7a466c_脚本.txt
+ad_project/
+
+# Backup/preview files
+index_testimonials_backup.html
+preview_sub.png
+sub_01.png
+sub_02.png
+sub_03.png
+sub_04.png
+sub_05.png
+sub_06.png
+sub_07.png
+sub_08.png
+
+# Generated media from processing
+omr_*.mp4
+*.raw.mp4
+
+# OS temporary files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
