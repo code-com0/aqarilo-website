@@ -57,3 +57,10 @@ omr_*.mp4
 Thumbs.db
 ehthumbs.db
 Desktop.ini
+
+# Untracked personal/media files (keep off GitHub)
+assets/video/hero-video-webm-backup.webm
+assets/video/villa-construction-timelapse-1.mp4
+assets/video/villa-construction-timelapse.mp4
+omar-facebook.jpg
+omar_static.mp4
